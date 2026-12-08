@@ -1,0 +1,20 @@
+# Triagem de urgência no Facilita
+
+Pesquisa de 28/11/2026. Escopo da interface: fluxo demonstrativo da porta de entrada do pronto atendimento adulto.
+
+| Fonte pública | Prática descrita | Aplicação no Facilita |
+| --- | --- | --- |
+| [Ministério da Saúde · HumanizaSUS](https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_classificaao_risco_servico_urgencia.pdf) e [Atenção Hospitalar](https://bvsms.saude.gov.br/bvs/publicacoes/caderno_humanizasus_atencao_hospitalar.pdf) | Acolhimento, escuta qualificada, avaliação inicial, prioridade por risco e vulnerabilidade e reavaliação durante a espera. | Chegada separada da classificação, ficha inicial, indicação de sinais de alerta e reavaliação com registro histórico. |
+| [Protocolo municipal de acolhimento publicado na BVS](https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_acolhimento_classificacao_risco.pdf) | Queixa, início e evolução, dor, Glasgow, sinais vitais, antecedentes, medicamentos e alergias. | Campos centrais na ficha e dados complementares recolhíveis. O profissional pode registrar dados ainda desconhecidos. |
+| [Hospital de Urgência de Teresina](https://antigo.pmt.pi.gov.br/2025/02/17/classificacao-de-risco-e-tema-de-treinamento-no-hut/) | Cinco níveis por cor. Emergência vermelha segue diretamente para a área de emergência ou trauma. | Cinco níveis selecionáveis. Vermelho aparece como encaminhamento imediato, fora da numeração de espera. |
+| [Einstein](https://www.einstein.br/n/vida-saudavel/classificacao-de-risco), [Unimed Cuiabá](https://www.unimed.coop.br/site/web/cuiaba/pronto-atendimento) e [ANS](https://www.gov.br/ans/pt-br/arquivos/assuntos/prestadores/qualiss-programa-de-qualificacao-dos-prestadores-de-saude-1/Ficha_tecnica_indicador_7.pdf) | Serviços privados de pronto atendimento também priorizam pela gravidade. A ANS relaciona categorias de diferentes escalas em seu indicador. | A interface registra o protocolo aplicado pela unidade. O intervalo de reavaliação é informado pelo profissional, sem uma meta universal de atendimento. |
+| [Cofen · Resolução 661/2021](https://www.cofen.gov.br/resolucao-cofen-no-661-2021/) e [CFM · Resolução 2.077/2014](https://portal.cfm.org.br/images/PDF/resolucao2077.pdf) | Na equipe de enfermagem, a classificação cabe ao enfermeiro capacitado no protocolo adotado. A porta hospitalar prevê acesso à classificação e atendimento médico. | Registro de enfermeiro ou médico com identificação fictícia. A fila tem estados de classificação, espera e atendimento. |
+| [Ministério da Saúde · Regulação de leitos](https://www.gov.br/saude/pt-br/composicao/saes/dahu/atencao-hospitalar/politica-nacional-de-atencao-hospitalar) | A gestão de leitos de internação envolve o Núcleo Interno de Regulação, as centrais e os critérios assistenciais pactuados. | A fila trata da porta de urgência. O campo de destino registra um setor de atendimento e não reserva leito. |
+
+## Comportamento da demonstração
+
+- **Ficha de triagem.** Identificador fictício, horário e forma de chegada, queixa e contexto clínico, sinais vitais e avaliação inicial. O profissional informa o nível, a justificativa, o protocolo e a identificação fictícia.
+- **Fila.** Casos encaminhados à emergência ficam destacados. Casos em espera são ordenados pela gravidade registrada, com horário de chegada como desempate. Casos ainda sem classificação ficam identificados.
+- **Reavaliação.** A ficha mostra as últimas medidas registradas. O profissional pode registrar novos dados, manter ou mudar a gravidade e definir novo intervalo. As decisões anteriores continuam no histórico.
+- **Apoio à decisão.** O SSDC e o LLM são experimentais. A entrada e a posição na fila dependem da classificação registrada pela equipe. As cores são uma referência visual e o sistema não executa discriminadores ou fluxogramas Manchester.
+- **Limites da versão.** Sessão local, registros fictícios, sem autenticação assistencial e sem prontuário multiusuário. Para uso em um serviço real, é necessário adotar e validar o protocolo específico da instituição, controlar acesso por profissional, proteger dados e testar o fluxo no contexto da unidade.

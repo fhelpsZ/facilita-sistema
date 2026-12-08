@@ -1,0 +1,6 @@
+-- Run manually as project database administrator AFTER creating Auth users.
+-- Replace UUIDs and run in a transaction. Do not expose as a public RPC.
+-- insert into public.organizations(id,name) values ('<organization-uuid>','Sua unidade');
+-- insert into public.memberships(organization_id,user_id,role)
+-- values ('<organization-uuid>','<auth-user-uuid>','admin');
+-- A clinical user requires a physician/nurse membership; admin has no clinical privileges.
